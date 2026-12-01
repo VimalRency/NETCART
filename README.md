@@ -26,3 +26,4 @@ Reconnect in third terminal. COMPANY company-demo-2026; PRODUCT 10000 Orange Jui
 Run make cert then make test with no server running. Four suites exercise TLS, unified carts, multi-product checkout, rollback, payment, concurrent purchases, history, compatibility and persistence. No actual payment gateway is connected. Existing V2 session tokens remain usable. Red Hat deployment and UDP behavior depend on local environment and firewall.
 # NETCART
 # NETCART
+# NETCART
